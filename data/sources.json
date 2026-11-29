@@ -1,0 +1,1323 @@
+[
+ {
+  "id": "admin_express",
+  "title": "ADMIN EXPRESS COG 2026",
+  "publisher": "IGN",
+  "homepage": "https://geoservices.ign.fr/adminexpress",
+  "license": "Licence Ouverte Etalab 2.0",
+  "vintage": "2026",
+  "description": "Contours des communes et départements (code officiel géographique), via le WFS de la Géoplateforme.",
+  "used_for": "Grille, commune et département de chaque case, terre/mer, population communale",
+  "files": [
+   {
+    "file": "communes.geojson",
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=ADMINEXPRESS-COG.2026%3Acommune&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&CQL_FILTER=code_insee_du_departement+IN+%28%2722%27%2C%2729%27%2C%2735%27%2C%2756%27%29&COUNT=5000",
+    "sha256": "8818a1a471ac33593a850c39208528798f974039bca02d82c98d9f7c9db1d17c",
+    "bytes": 93330309,
+    "retrieved": "2026-11-28"
+   },
+   {
+    "file": "departements.geojson",
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=ADMINEXPRESS-COG.2026%3Adepartement&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&CQL_FILTER=code_insee+IN+%28%2722%27%2C%2729%27%2C%2735%27%2C%2756%27%2C%2744%27%2C%2749%27%2C%2750%27%2C%2753%27%2C%2761%27%2C%2772%27%2C%2785%27%29&COUNT=5000",
+    "sha256": "738c7eab0e5c8a7d0a6319788329cceb525d2fd02700abc2b1bcaa4d1878b7f0",
+    "bytes": 55083433,
+    "retrieved": "2026-11-28"
+   }
+  ]
+ },
+ {
+  "id": "bd_alti",
+  "title": "BD ALTI (MNT)",
+  "publisher": "IGN",
+  "homepage": "https://geoservices.ign.fr/bdalti",
+  "license": "Licence Ouverte Etalab 2.0",
+  "vintage": "service WMS-R",
+  "description": "Altitude, couche ELEVATION.ELEVATIONGRIDCOVERAGE rééchantillonnée à 100 m par le service WMS-R de la Géoplateforme.",
+  "used_for": "Altitude moyenne et max, relief",
+  "files": [
+   {
+    "file": "tile_100m_79042_6805984_179042_6905984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=79042,6805984,179042,6905984&WIDTH=1000&HEIGHT=1000&FORMAT=image/x-bil;bits=32",
+    "sha256": "e3dc119a9232b7eeee8ae5942c4e766cfe9b1eb1d5c9eb0b22b687ada440535e",
+    "bytes": 4000000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_179042_6805984_279042_6905984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=179042,6805984,279042,6905984&WIDTH=1000&HEIGHT=1000&FORMAT=image/x-bil;bits=32",
+    "sha256": "385ab34ac974f229b8a4fb474a882f9b2404e188db0523a6aaee361399b46762",
+    "bytes": 4000000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_279042_6805984_379042_6905984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=279042,6805984,379042,6905984&WIDTH=1000&HEIGHT=1000&FORMAT=image/x-bil;bits=32",
+    "sha256": "9063aa243820846f04266d16f9d54fb636dd96c5d7854cd3a26ad593362c0d78",
+    "bytes": 4000000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_379042_6805984_420742_6905984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=379042,6805984,420742,6905984&WIDTH=417&HEIGHT=1000&FORMAT=image/x-bil;bits=32",
+    "sha256": "911c546ded89b07d2bdd368c9b8e6a850963b7961d7121b0b28e6e3e111b71f9",
+    "bytes": 1668000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_79042_6705984_179042_6805984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=79042,6705984,179042,6805984&WIDTH=1000&HEIGHT=1000&FORMAT=image/x-bil;bits=32",
+    "sha256": "786fc8221b30378821bb44ef68d53557dffbc366a07dfffcf04d7aa79d4ffd28",
+    "bytes": 4000000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_179042_6705984_279042_6805984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=179042,6705984,279042,6805984&WIDTH=1000&HEIGHT=1000&FORMAT=image/x-bil;bits=32",
+    "sha256": "d8d1e7cee40a9fac56e7211ea3787dc5677a2b6db405dfc4968f7dacdc60e7ff",
+    "bytes": 4000000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_279042_6705984_379042_6805984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=279042,6705984,379042,6805984&WIDTH=1000&HEIGHT=1000&FORMAT=image/x-bil;bits=32",
+    "sha256": "040a3c482e7d65cd9a998ec16af63ff5d0f5af2eb1e65af34d7561504ff4907d",
+    "bytes": 4000000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_379042_6705984_420742_6805984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=379042,6705984,420742,6805984&WIDTH=417&HEIGHT=1000&FORMAT=image/x-bil;bits=32",
+    "sha256": "f308a71922b94f81d3610c34ab8ee3cf7715f1c0829ed209aaf0dbba9a83dd29",
+    "bytes": 1668000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_79042_6684084_179042_6705984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=79042,6684084,179042,6705984&WIDTH=1000&HEIGHT=219&FORMAT=image/x-bil;bits=32",
+    "sha256": "34bc60828657d70698c32b9510b5225e27ab344fbed9da45e1df7168fe817e58",
+    "bytes": 876000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_179042_6684084_279042_6705984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=179042,6684084,279042,6705984&WIDTH=1000&HEIGHT=219&FORMAT=image/x-bil;bits=32",
+    "sha256": "b1f7ffbe20eaf552c6491ade98569df5e29f2fa94556fc9a7945ace40be9bd95",
+    "bytes": 876000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_279042_6684084_379042_6705984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=279042,6684084,379042,6705984&WIDTH=1000&HEIGHT=219&FORMAT=image/x-bil;bits=32",
+    "sha256": "2aa36b38b237eb0caed77528f396af42b9f081cd0aeccc6f1367cdb5ad5de2d0",
+    "bytes": 876000,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "tile_100m_379042_6684084_420742_6705984.bil",
+    "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ELEVATION.ELEVATIONGRIDCOVERAGE&STYLES=&CRS=EPSG:2154&BBOX=379042,6684084,420742,6705984&WIDTH=417&HEIGHT=219&FORMAT=image/x-bil;bits=32",
+    "sha256": "79456cbe69ce2138d12479a4f0fdb641973c0e4153c925d49670540921b17e17",
+    "bytes": 365292,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "id": "clc_2018",
+  "title": "Corine Land Cover 2018",
+  "publisher": "Copernicus / SDES (diffusion IGN)",
+  "homepage": "https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0",
+  "license": "Politique de données Copernicus (accès libre, citer la source)",
+  "vintage": "2018",
+  "description": "Occupation du sol en 44 postes, unité minimale 25 ha, via le WFS de la Géoplateforme.",
+  "used_for": "Occupation du sol dominante, parts de forêt, cultures, bocage, urbain",
+  "files": [
+   {
+    "file": "clc18_000000.geojson",
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=LANDCOVER.CLC18_FR%3Aclc18_fr&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&COUNT=5000&BBOX=79042%2C6684084%2C420742%2C6905984%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A2154&STARTINDEX=0&SORTBY=id",
+    "sha256": "852fcea13e69e35b105c7ed50ee18df89417c9a2183259eae59d52f9ad3e54a3",
+    "bytes": 13971993,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "clc18_005000.geojson",
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=LANDCOVER.CLC18_FR%3Aclc18_fr&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&COUNT=5000&BBOX=79042%2C6684084%2C420742%2C6905984%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A2154&STARTINDEX=5000&SORTBY=id",
+    "sha256": "1ea4124a51840badb0cde8af4628603a382bf117ae26d459130d9609d8a92b5b",
+    "bytes": 12456397,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "clc18_010000.geojson",
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=LANDCOVER.CLC18_FR%3Aclc18_fr&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&COUNT=5000&BBOX=79042%2C6684084%2C420742%2C6905984%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A2154&STARTINDEX=10000&SORTBY=id",
+    "sha256": "fb77172df05c6229dc3f95247794aa96bf8842d2bdbbe98c458ad27872cc916c",
+    "bytes": 12587604,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "clc18_015000.geojson",
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=LANDCOVER.CLC18_FR%3Aclc18_fr&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&COUNT=5000&BBOX=79042%2C6684084%2C420742%2C6905984%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A2154&STARTINDEX=15000&SORTBY=id",
+    "sha256": "32ce8381bb8d52daf313d976b66b3d45e396ad6ffe98d959a329890bfac09b37",
+    "bytes": 17362346,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "clc18_020000.geojson",
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=LANDCOVER.CLC18_FR%3Aclc18_fr&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&COUNT=5000&BBOX=79042%2C6684084%2C420742%2C6905984%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A2154&STARTINDEX=20000&SORTBY=id",
+    "sha256": "d42388fabe28d073c6b204a9fdd62a9deef6fb22d4f4774435a2e85866dc1404",
+    "bytes": 17816389,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "clc18_025000.geojson",
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=LANDCOVER.CLC18_FR%3Aclc18_fr&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&COUNT=5000&BBOX=79042%2C6684084%2C420742%2C6905984%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A2154&STARTINDEX=25000&SORTBY=id",
+    "sha256": "fe4024169dc92be94303757b527d5ae655c66ddea54681fb12e65c4fdfd87e8e",
+    "bytes": 8981524,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "id": "insee_aav",
+  "title": "Aires d'attraction des villes 2020 (composition au 1er janvier 2026)",
+  "publisher": "INSEE",
+  "homepage": "https://www.insee.fr/fr/information/4803954",
+  "license": "Licence Ouverte Etalab 2.0",
+  "vintage": "2026",
+  "description": "Communes membres de chaque aire d'attraction.",
+  "used_for": "Définition des villes et de leur emprise",
+  "files": [
+   {
+    "file": "AAV2020_au_01-01-2026.zip",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/4803954/AAV2020_au_01-01-2026.zip",
+    "sha256": "d97eef10acc2f5d174999cf98673ac1a3c4d5237ca39930774085f0bd2b13493",
+    "bytes": 1104423,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "id": "insee_melodi",
+  "title": "Recensement 2023 et Filosofi 2023, via l'API Melodi",
+  "publisher": "INSEE",
+  "homepage": "https://portail-api.insee.fr/catalog/api/a890b735-159c-4c91-90b7-35159c7c9126",
+  "license": "Licence Ouverte Etalab 2.0",
+  "vintage": "2023",
+  "description": "Population, emplois au lieu de travail par secteur et catégorie socioprofessionnelle (DS_RP_POPULATION_PRINC, DS_RP_EMPLOI_LT_COMP), niveau de vie médian (DS_FILOSOFI_CC).",
+  "used_for": "Population des villes, Nourriture, Production, Or, citoyens",
+  "files": [
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_013.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-013&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "577f584dafb23a41e929df95eb6a03e8edb02d3b4f0d3273091daee40fe57556",
+    "bytes": 992,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_013.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-013&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "b0a2773f49a3b525bde349c1e294984701d2d4ee8d77110f6e68eeb838814928",
+    "bytes": 5290,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_013.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-013&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "1ebb49f31953bc5f012bcd7bae2bd7adf1b85a810b116bc6cb652fdb4c7af3c5",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_032.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-032&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "b58c961f17fbd82c2aab474361fcd12a14452ea1e58c3f63f961ea3f159648e4",
+    "bytes": 992,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_032.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-032&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "e493fe69fa8840e4c57f2c68f1f23eb6b5c86a2bae53ff0a86b3536961cd2096",
+    "bytes": 5292,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_032.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-032&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "d373b7ae08ab056dd4e2ca0c77641754d5de5ff2b48e4b66fd0ab54f6f12c01d",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_052.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-052&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "33c72a5545d062ef22fe74c8b029a950050e8abbba34cebce19d4f08e4649684",
+    "bytes": 992,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_052.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-052&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "ab48f9580e36e7041a398980918cbc9a78efd51d46a7e3e0ed1800d9eaa6f708",
+    "bytes": 5291,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_052.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-052&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "f7d81bbff91cf80359ce70f7ba7c4f66e852a1390da42165011c2c08efd05cf1",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_053.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-053&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "1d632a26ae5a9b6a06793fe463ba95e701ffcc4250a63129974d8473e64a48dc",
+    "bytes": 992,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_053.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-053&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "026c3ab25edf789ee4696c0ce19305d6d300063fca0599eaf1de876b131257f6",
+    "bytes": 5284,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_053.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-053&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "656536b9ad663353ecea328593abd3ea5a5d0c7fe90c9994c9075898967011a9",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_056.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-056&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "126044695a3bed9dac4e7e012582425c396735476ddfb5af0037775a58738857",
+    "bytes": 992,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_056.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-056&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "caff17f77a9ed5897bf44ab58bbe38e012d42b68390b1445b38322f61b2e5b12",
+    "bytes": 5284,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_056.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-056&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "bacb8a7d5653284bff0e8c23dc0c3a1c8b8163d867908f05b1dd7576f1c08423",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_057.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-057&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "82e04b5c466e674f9ccea123b2ad1f1deaff2267ee58d4d7a80b0f32bdfd096f",
+    "bytes": 992,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_057.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-057&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "5765bddd1f4be51b348f20def74c20b13ac5a112d2c39da488e445abc7cc4d7e",
+    "bytes": 5284,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_057.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-057&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "761d2dcab9bc09e557dc4a4911e3ec7cd4fecf8d0c25fb628a32f313026522fc",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_088.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-088&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "e19a01482513ccb9a696b538a570f6527e79ed13818d6c231799c362cd236333",
+    "bytes": 992,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_088.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-088&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "f3c7aae4cd9a3fbfff811a5582c2a5d0097073d2ebc89700ccb66e245bc64062",
+    "bytes": 5282,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_088.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-088&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "87050a54157f9a7aa2a008eb5370e98c05f0de57d6205f9a95d7118dbdc1cbcc",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_113.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-113&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "afcd9d447b6687d0149cab63c615a28eeb0385f2c5d7e526251710814d2a3b30",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_113.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-113&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "7346b49d8cb74b33fcf06e8cdeb3f864c2e5ae1ecfefac55da45beb5437cc9d3",
+    "bytes": 5279,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_113.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-113&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "551a797a77f8efffb330da99d7e8952c1f7f2dfda94657c893ace0325f6fadf5",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_149.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-149&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "8a6066319b621efac62d556ad9c57ae862ae894edbb521c11c6d49f77834e8ec",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_149.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-149&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "1cf8a66819d80ba177028b10ad212a4c269949db64577644d3414e28c9f86ca3",
+    "bytes": 5278,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_149.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-149&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "e3309615f3fc46847379cb5f3cb87d8ad777051be24dc0deb0c29afdbe003314",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_169.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-169&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "57dfde40d43f468f42084e80e6459e069dfc70e4f117ee534a684846a2aa29ab",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_169.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-169&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "b59779b687dbd941ce0c8e9fe35a5c654912db692f2b513f26c6a33634fa0c13",
+    "bytes": 5279,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_169.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-169&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "b234fe8f0447ecd42ffc21b0e6834fde0826725f575ffcc5df722847c98757e6",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_172.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-172&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "b0788572dd2a6fd2788bb1fc337b80170a2252a084bfde8cf15075ccd5dcd202",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_172.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-172&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "8398e590f16126e293d93f8e79bc11f06d6b376fb7716883c89630ee008005d7",
+    "bytes": 5275,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_172.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-172&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "f3ae382dbcb4f40d779e360ab89b3b5bce374e4c40d552af373a01b8b1502b9f",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_187.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-187&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "60f64a1ced0620ffecd609bfa2e48403c78e12f83e7b351a8f45cdbd5515e905",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_187.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-187&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "59694ecc9d1cf68fa3db8116a68a7ff0e75b9285732ece2d34fa6be040ab63a9",
+    "bytes": 5277,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_187.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-187&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "46881db4bb81b1eee1ca308626a27e2523e6925ff921da28f4f677dbefdf0990",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_188.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-188&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "0883f76b6547a3c3cdad7181a30bcb9b626292d02b0c20188f3224a7e47562e8",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_188.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-188&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "b9010ed698a2ec49a1b49615042a2839d6c5ed5066285ec8e48b532c70b67fe0",
+    "bytes": 5277,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_188.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-188&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "f8b52334654e580a43acb171f3798bc97a12493505e2c4480bb9e3a87ed1fb37",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_207.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-207&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "990af0c3c668a7682858f26b7fc525f22faac4b07cc1fbabb53101588443f137",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_207.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-207&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "c7f1c6b30ba1dc4d75834f72deba489c2a8cf79fac85b1f20e905915fc1a08f2",
+    "bytes": 5276,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_207.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-207&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "097ac08a2316bfc542573faa5687722dc677250b2c7563f0abef030a98520d77",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_214.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-214&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "d83b984e628409e7ab177885a73767e1b0dd9f0f77fd6e41688831756c26a561",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_214.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-214&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "8289e7de44fd290a4d8078d0020afed54cf029dfe59e114c8833cc2e3a8d91cd",
+    "bytes": 5275,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_214.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-214&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "1bb67be17f8fbe9b5581bd8fee1db877778a78cd46e5e5357531071f29b900ca",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_229.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-229&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "3eb92d67e6bbdc6d428104613541321f2412daf8371323151b692fb0900dd367",
+    "bytes": 996,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_229.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-229&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "6adec899233d130f8ee7b6425ec6dec41e57d0dbcfdbb1664e0d56cb71399ce0",
+    "bytes": 5276,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_229.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-229&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "88dbc3f2b6995c8127d462da4f6c0615bd9dd86592a72c61315c282fff1fb6a8",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_255.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-255&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "71465d13d91ce8f9fe2dde981b74661b290abd093a51a4f0852320ac841368d9",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_255.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-255&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "6c7d0dba598713cd18e821c8600256c91bd184f25dc893875d3249a381291893",
+    "bytes": 5276,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_255.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-255&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "c435cf009730ac21c23ff8a24549a56ba8ef0ee9c2bff6edf6b3676dca76d95b",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_257.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-257&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "8434a7942326b7193b0a2ad17342d5bdadb4f9c16642e0192a3c852a2f3d4edb",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_257.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-257&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "0d4c0dedac3bec079d1b6876e5d20390b55043c13e8541a824d53f3fadfd5e54",
+    "bytes": 5275,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_257.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-257&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "9944b571898559b48f8544edaf65d9904d94584f6663776b2564714fbca2c8ca",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_272.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-272&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "57a24ad68450b4d99441f7ac2bb0549bd7faee63b9ee313f793dc1755c345bee",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_272.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-272&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "5539eb5a89e768d7df079942ea3294e577f1431b36dc6c8ce85a93c14c5a5bbf",
+    "bytes": 5274,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_272.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-272&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "442a4c1768cd9cb1b9a5dd44493e2cbda847592952a477bdaee7604bdaf3d861",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_289.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-289&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "8b9dc787f590459d4a8fbd67611dfe3d2f03083b39de2a25bd2aefb867bdfd01",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_289.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-289&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "c386f1f5e7a1f2dfd8623461ae3e2fd414f99e2775fae7a33db54acd835a8617",
+    "bytes": 5275,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_289.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-289&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "2eb0b0362927cc33a2d0b859ca31ae32af7d8d555cbc81019daad2ffec5854a1",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_292.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-292&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "9ef8b1dcb8c6ac333bef4f3a656a535233663f8d5d157052c34d6afee64e640e",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_292.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-292&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "2a31a8de8c9bfce52b1ddea8dcfbecf54db71e61f8e3a605c559d96fac8c18e5",
+    "bytes": 5270,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_292.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-292&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "4aeea23083676e094689ec904cf7e1439f6ec58119506b1929492c497e351686",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_296.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-296&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "64de368c1a56a49bf4fd6889befe0141d7e7375ab5f4d72441052b97f7c01be1",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_296.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-296&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "81f5eb2f12f0bddc2007d6a3a135891e52c36c999f139d56387295bae7f29fd6",
+    "bytes": 5273,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_296.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-296&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "a61de4a780f8a81225f951c6152313fa93e049aae60c80317b7f0fafa3c57655",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_305.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-305&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "4a0ff63a7312954a59aab5b2ae5128bbe3e0490b30748655bfe77d46a2aee3f7",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_305.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-305&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "b0122ff89845c5693df478e5833621d66ed4a654edad9693e1fb2fa898844c73",
+    "bytes": 5271,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_305.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-305&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "92a06a1d840829847c2423d47e06342dc09689ef0dea5a2294f4c3c3e37624bd",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_353.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-353&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "f2446cb58f972dfe07e9ddb5e682a56221899018e02377a09b01bd0d7afbfeb2",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_353.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-353&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "dcb9628855776c2b33143b3bfd1681789b94c3b4d91444061fed626190460d36",
+    "bytes": 5270,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_353.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-353&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "4b0ae9c3a81e5c4141a1c1d0a461b420e3b47ebaf8a32608cc656d6673a16951",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_394.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-394&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "4c21203cfdd442ee92712782158e840e6b022a8e22c95102dc38849d5f8ebe14",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_394.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-394&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "61efdb2e43135869784d95091bca4b7b0d9569bf8d76c9940615097bad702703",
+    "bytes": 5270,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_394.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-394&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "fe0fcd7f4533d67115bfb551c2dc01f278add6fea84c2cd36e79a05203fba64f",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_431.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-431&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "a558d5433a9675e3b3aa8a9205b7a4364d8ac7f4d05ced1798d4e9033459fe6c",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_431.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-431&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "980d1672210ac39538a59c188fa68d2c7253478fed09ec2d2278d910b43f8109",
+    "bytes": 5273,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_431.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-431&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "dcbcfe7ae921db81a04f6488cbcf49ca4df1130beba9e1119712bacc1596e366",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_469.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-469&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "b99d8646c534e4ba53d7d3d21161a042d28499201abc6913455835aa483cb7bc",
+    "bytes": 991,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_469.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-469&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "26af43aef81e496f93193abbb0c4cd28903ae7568acdaad7aeddeb77d1033fc0",
+    "bytes": 5267,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_469.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-469&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "fe29c5749be79cd258c0cf6647d66657aba2f5b84b183b3718864ba03fa7058f",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_474.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-474&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "f94d904f25432110d82db93816d568a516f4910c9136acf8c357efc0c655fd9e",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_474.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-474&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "5d02feccb479c61f1282c766a4e2b6677f3da9fe72d02893f7324419a8034b3a",
+    "bytes": 5270,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_474.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-474&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "829e1f23d9e0d687d703a3f34cb02ed3c8093ec6111f51649b62dc72e50fe7dd",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_477.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-477&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "a3514c7708ee13f6cdc5f80e602cc215714c4d01845f974b34479aeff65e2ec1",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_477.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-477&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "c024c2d81f54a7b182bc423bc78511c9b384946f9619cd5565194582f7731f84",
+    "bytes": 5269,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_477.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-477&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "a7e7fc95764c171fedcbb3f62a07a08d9697ce0ef9ba957a4f52acdabceb9434",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_525.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-525&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "eac0e79729f0a50c66b2fba9256f2d7e9a5e6a8d5ff9d7ac6bcaa9aec5274fea",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_525.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-525&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "f45d6a8b35b16a4db8fffb543e5bd89954fb074d5c9448ed462fca36e7957ad1",
+    "bytes": 5268,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_525.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-525&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "37dbd26cb69f30b2f3c3dcfecec8db7d8f32c32da9361010a7babc590835acc3",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_526.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-526&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "aeddc004b5e35ba30b901d59e8e705adecf36f9e9c3507425b594abd2a943dd8",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_526.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-526&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "59c9b115bcccf092410781ed10c9bb797c58c8024f6f6608069275d0d418f6b3",
+    "bytes": 5267,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_526.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-526&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "d40e0f30ccaa6e60897e3093af51b5f938a5af0cfb262311ef0a1bec6ebbf427",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_531.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-531&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "e5f4f5b3b494e2e78d5b4252a0a66f26b615e66162c1cf39a95af4ecdfe394fc",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_531.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-531&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "0fcfc17a2b56eb13fba665c8f8344ff3871b2b0becf5870a551668d645ab494b",
+    "bytes": 5267,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_531.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-531&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "f8d50e2d13fc2f4326b834571fd9084c4f247ab091b3be0f87bb82efb03d6381",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_538.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-538&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "ae3246cd51ba6ebd7b0a0bf3ca74e75566ef608c60cb2f262325bbfe079a5809",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_538.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-538&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "cae5fd7e895daf4b09908ae1466f50776b1867122e77c7a73a105e55cb5b8f7a",
+    "bytes": 5262,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_538.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-538&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "58e29c4fb3aa7267823af6d199d7bd777178241c737cf44a8509a4283c185613",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_551.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-551&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "c792866ea1bb18d7b64a91a9e895b91311ff2d7beac7045907a93d12194573ec",
+    "bytes": 995,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_551.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-551&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "d1f8704ccacd7f15992bc8c15a6ad3c6c05c7a0c4a8c2b3e85544c20810f7de7",
+    "bytes": 5267,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_551.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-551&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "7cb31487731bee3467c5253a1ef00a3d0f4e15b1249799f05620a35cf258733f",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_556.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-556&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "5d064951c7901506c5e5f59b7281f9cbbba1313c0100ad509b5020d81f54f233",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_556.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-556&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "237d7f4af5614bcb61903f9dcce67bb5c9a9937e024d53a82e971e93d8f10bbb",
+    "bytes": 5264,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_556.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-556&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "c1a9f9f603f94609150d6946227ba8eea70dea33f5bb0932ba38549efb1d3701",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_557.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-557&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "108f5680e786fb58c72137eec34fcd448fe3f591118a9defd5a3ed9ffe7b74fb",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_557.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-557&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "4de2ac3c15010b2bf504413962f1ca6ee911ff6fb3f87c7aa0f24fcbcd307c70",
+    "bytes": 5266,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_557.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-557&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "daf966789365d734ab0965eb9cee778d5d22419d74846594acee421a16af1e52",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_567.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-567&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "4e996939359a7a32f29430eb466999d36bd138dc56579ed8a3065c6022378375",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_567.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-567&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "bf5beabed6c034fd63d889292289b5f399dd68dbcc76e9aca4f95bb63b7f8e49",
+    "bytes": 5265,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_567.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-567&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "3f95be7aa3e6c4a925818c2b862e7a49936875caa9e3a7f22dbb94157a2b424b",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_578.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-578&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "427845c28519da6d0694caab7593ee0e73fadb06de734779e6f2f5f80ed3b2cc",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_578.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-578&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "07bb97f49d0d41bdc464f6bf013d2470b20a22949f01fa8cff8904730106607f",
+    "bytes": 5265,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_578.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-578&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "a6f60d0a83f81187e812d566d0ed64091bc1fc5013365225bca4540c4088b7af",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_605.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-605&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "1f5312e13d34bd2288ec11b7e767d79945d57c1ff762e302c518af92ae753451",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_605.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-605&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "ac7e8ac1937df9f1dd6a28bf6874935b042e28196077694ee2e39f35aea8d7eb",
+    "bytes": 5264,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_605.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-605&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "b210a25683df3dbf85e8f42f04c4dbf7c960ef7e459093621bc4413329740889",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_621.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-621&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "7d027970fb76982987f23441c7e10f141301e5c8dae7bdea10722788bdef8569",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_621.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-621&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "9dfa872182d0e1e7fc576821ab39f890fff4c134fbf1de093cd7cedd454c5ac9",
+    "bytes": 5267,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_621.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-621&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "2c3ef34acd3c57e777fa3a37959ece84c8ec7045d93ad0ecf7e0ecfea19cf5ec",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_656.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-656&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "2dbacc3805d213231f7ba0bf904959a8f7a30aacacf2dc5c60c7e5de925a2748",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_656.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-656&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "b3eef55060cc348eeeeb16ca4f1eab10e17a1935bbcd1b4480384dd3814062c8",
+    "bytes": 5264,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_656.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-656&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "89278093e599c565d3fb79af1b0a46c64d1ae7c5a733885319f12606a51ef892",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_663.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-663&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "dabfe257c2bca1722c9c93d40912532f4eeccd70184b90a3a67a06c4a89b733b",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_663.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-663&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "a9645b20709cf03d7f5d3ae75cc75e18c78cb8eca0fa6e4c2384d27f7ab61888",
+    "bytes": 5263,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_663.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-663&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "91e1bf0074847efc6964e7b529028c7f7df4ed134b39f4d13223f9d393444817",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_666.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-666&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "5eb367fca9f4d2aad621c4026d259251637fe21a1c6bd4a90aa03be525ad7abf",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_666.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-666&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "b63e5bff601e84e619fc4d20363e3f71a63a61a40dff3d2687008d01b75a4002",
+    "bytes": 5267,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_666.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-666&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "b93a659d8d977bbf3ee6707d43c89c08a05e6c99f8764260f2f1871caed95797",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_667.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-667&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "c7290c8b5b3577d759a93b09d7fb64cc6c0b41e06e56aa839397ad7eed14f58e",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_667.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-667&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "54f8ad54ddaaef1e670e75f472da8092592cae077a81628604213f26ee49516c",
+    "bytes": 5264,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_667.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-667&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "bca5b973a438bdec96ff84403200b4a2e282146284d1bc12b2048a58f9e03217",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_AAV2020_668.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-AAV2020-668&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "a98c5d8ac4bffe438b0136faac86d1f36619ac7d7707dc6888734ab433bf8cca",
+    "bytes": 990,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_AAV2020_668.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-AAV2020-668&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "5fee78af2881497ed47090a718273b3405d6126adf462aa922ab158203997b06",
+    "bytes": 5263,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_AAV2020_668.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-AAV2020-668&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "60edc9b761ea051da121bdb0d2d3e3a1773b78130e3ceeef1f62af47c0b30ae5",
+    "bytes": 1044,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_POPULATION_PRINC_2026_REG_53.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_POPULATION_PRINC?GEO=2026-REG-53&TIME_PERIOD=2023&SEX=_T&AGE=_T",
+    "sha256": "889c329ca11d063c3d335e16c7cb78935b8c080dc4a9416bd4457cef508350c2",
+    "bytes": 983,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_RP_EMPLOI_LT_COMP_2026_REG_53.json",
+    "url": "https://api.insee.fr/melodi/data/DS_RP_EMPLOI_LT_COMP?GEO=2026-REG-53&TIME_PERIOD=2023&SEX=_T&EMPFORM=_T",
+    "sha256": "ac7c44e2039294eb7caa56c00b0526b5ae15156d8b6971f4dfd9e8ec3cf4f700",
+    "bytes": 5236,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_2026_REG_53.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?GEO=2026-REG-53&FILOSOFI_MEASURE=MED_SL",
+    "sha256": "a8dd8f6f803487694864378b625de36546487e17c2378e3951d53e52bba7b72d",
+    "bytes": 1034,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0000.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-22001&GEO=2026-COM-22002&GEO=2026-COM-22003&GEO=2026-COM-22004&GEO=2026-COM-22005&GEO=2026-COM-22006&GEO=2026-COM-22008&GEO=2026-COM-22009&GEO=2026-COM-22011&GEO=2026-COM-22012&GEO=2026-COM-22013&GEO=2026-COM-22014&GEO=2026-COM-22015&GEO=2026-COM-22016&GEO=2026-COM-22018&GEO=2026-COM-22019&GEO=2026-COM-22020&GEO=2026-COM-22021&GEO=2026-COM-22023&GEO=2026-COM-22024&GEO=2026-COM-22025&GEO=2026-COM-22026&GEO=2026-COM-22028&GEO=2026-COM-22029&GEO=2026-COM-22030&GEO=2026-COM-22031&GEO=2026-COM-22032&GEO=2026-COM-22033&GEO=2026-COM-22034&GEO=2026-COM-22035&GEO=2026-COM-22036&GEO=2026-COM-22037&GEO=2026-COM-22039&GEO=2026-COM-22040&GEO=2026-COM-22041&GEO=2026-COM-22042&GEO=2026-COM-22044&GEO=2026-COM-22045&GEO=2026-COM-22046&GEO=2026-COM-22047&GEO=2026-COM-22048&GEO=2026-COM-22049&GEO=2026-COM-22050&GEO=2026-COM-22052&GEO=2026-COM-22053&GEO=2026-COM-22054&GEO=2026-COM-22055&GEO=2026-COM-22056&GEO=2026-COM-22057&GEO=2026-COM-22059&GEO=2026-COM-22060&GEO=2026-COM-22061&GEO=2026-COM-22062&GEO=2026-COM-22063&GEO=2026-COM-22064&GEO=2026-COM-22065&GEO=2026-COM-22067&GEO=2026-COM-22068&GEO=2026-COM-22069&GEO=2026-COM-22070&GEO=2026-COM-22071&GEO=2026-COM-22072&GEO=2026-COM-22073&GEO=2026-COM-22074&GEO=2026-COM-22075&GEO=2026-COM-22076&GEO=2026-COM-22077&GEO=2026-COM-22079&GEO=2026-COM-22081&GEO=2026-COM-22082&GEO=2026-COM-22083&GEO=2026-COM-22084&GEO=2026-COM-22085&GEO=2026-COM-22086&GEO=2026-COM-22087&GEO=2026-COM-22088&GEO=2026-COM-22090&GEO=2026-COM-22091&GEO=2026-COM-22092&GEO=2026-COM-22093&GEO=2026-COM-22094&GEO=2026-COM-22095&GEO=2026-COM-22096&GEO=2026-COM-22097&GEO=2026-COM-22098&GEO=2026-COM-22099&GEO=2026-COM-22101&GEO=2026-COM-22103&GEO=2026-COM-22104&GEO=2026-COM-22105&GEO=2026-COM-22106&GEO=2026-COM-22107&GEO=2026-COM-22108&GEO=2026-COM-22109&GEO=2026-COM-22110&GEO=2026-COM-22111&GEO=2026-COM-22112&GEO=2026-COM-22113&GEO=2026-COM-22114&GEO=2026-COM-22115",
+    "sha256": "e1ed2e17fc3248d62ed0d7d2e466b557460771a5d28dd4c750532cb56f221840",
+    "bytes": 38462,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0100.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-22116&GEO=2026-COM-22117&GEO=2026-COM-22118&GEO=2026-COM-22119&GEO=2026-COM-22121&GEO=2026-COM-22122&GEO=2026-COM-22124&GEO=2026-COM-22126&GEO=2026-COM-22127&GEO=2026-COM-22128&GEO=2026-COM-22129&GEO=2026-COM-22131&GEO=2026-COM-22132&GEO=2026-COM-22133&GEO=2026-COM-22134&GEO=2026-COM-22135&GEO=2026-COM-22136&GEO=2026-COM-22137&GEO=2026-COM-22138&GEO=2026-COM-22139&GEO=2026-COM-22140&GEO=2026-COM-22141&GEO=2026-COM-22143&GEO=2026-COM-22144&GEO=2026-COM-22145&GEO=2026-COM-22146&GEO=2026-COM-22147&GEO=2026-COM-22148&GEO=2026-COM-22149&GEO=2026-COM-22150&GEO=2026-COM-22152&GEO=2026-COM-22153&GEO=2026-COM-22155&GEO=2026-COM-22156&GEO=2026-COM-22157&GEO=2026-COM-22158&GEO=2026-COM-22160&GEO=2026-COM-22161&GEO=2026-COM-22162&GEO=2026-COM-22163&GEO=2026-COM-22164&GEO=2026-COM-22165&GEO=2026-COM-22166&GEO=2026-COM-22168&GEO=2026-COM-22169&GEO=2026-COM-22170&GEO=2026-COM-22171&GEO=2026-COM-22172&GEO=2026-COM-22174&GEO=2026-COM-22175&GEO=2026-COM-22176&GEO=2026-COM-22177&GEO=2026-COM-22178&GEO=2026-COM-22179&GEO=2026-COM-22180&GEO=2026-COM-22181&GEO=2026-COM-22182&GEO=2026-COM-22183&GEO=2026-COM-22184&GEO=2026-COM-22185&GEO=2026-COM-22186&GEO=2026-COM-22187&GEO=2026-COM-22188&GEO=2026-COM-22189&GEO=2026-COM-22190&GEO=2026-COM-22193&GEO=2026-COM-22194&GEO=2026-COM-22195&GEO=2026-COM-22196&GEO=2026-COM-22197&GEO=2026-COM-22198&GEO=2026-COM-22199&GEO=2026-COM-22201&GEO=2026-COM-22202&GEO=2026-COM-22203&GEO=2026-COM-22204&GEO=2026-COM-22205&GEO=2026-COM-22206&GEO=2026-COM-22207&GEO=2026-COM-22208&GEO=2026-COM-22209&GEO=2026-COM-22210&GEO=2026-COM-22211&GEO=2026-COM-22212&GEO=2026-COM-22213&GEO=2026-COM-22214&GEO=2026-COM-22215&GEO=2026-COM-22216&GEO=2026-COM-22217&GEO=2026-COM-22218&GEO=2026-COM-22219&GEO=2026-COM-22220&GEO=2026-COM-22221&GEO=2026-COM-22222&GEO=2026-COM-22223&GEO=2026-COM-22224&GEO=2026-COM-22225&GEO=2026-COM-22226&GEO=2026-COM-22227&GEO=2026-COM-22228",
+    "sha256": "7fb97a1127c47fcea576e1dfd828ff441fda939bb974fdb08232fa606edeacb1",
+    "bytes": 38398,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0200.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-22229&GEO=2026-COM-22231&GEO=2026-COM-22232&GEO=2026-COM-22233&GEO=2026-COM-22234&GEO=2026-COM-22235&GEO=2026-COM-22236&GEO=2026-COM-22237&GEO=2026-COM-22238&GEO=2026-COM-22239&GEO=2026-COM-22240&GEO=2026-COM-22241&GEO=2026-COM-22242&GEO=2026-COM-22243&GEO=2026-COM-22244&GEO=2026-COM-22245&GEO=2026-COM-22246&GEO=2026-COM-22248&GEO=2026-COM-22249&GEO=2026-COM-22250&GEO=2026-COM-22251&GEO=2026-COM-22254&GEO=2026-COM-22255&GEO=2026-COM-22256&GEO=2026-COM-22257&GEO=2026-COM-22258&GEO=2026-COM-22259&GEO=2026-COM-22260&GEO=2026-COM-22261&GEO=2026-COM-22262&GEO=2026-COM-22263&GEO=2026-COM-22264&GEO=2026-COM-22265&GEO=2026-COM-22266&GEO=2026-COM-22267&GEO=2026-COM-22268&GEO=2026-COM-22269&GEO=2026-COM-22271&GEO=2026-COM-22272&GEO=2026-COM-22273&GEO=2026-COM-22274&GEO=2026-COM-22275&GEO=2026-COM-22276&GEO=2026-COM-22277&GEO=2026-COM-22278&GEO=2026-COM-22279&GEO=2026-COM-22280&GEO=2026-COM-22281&GEO=2026-COM-22282&GEO=2026-COM-22283&GEO=2026-COM-22284&GEO=2026-COM-22285&GEO=2026-COM-22286&GEO=2026-COM-22287&GEO=2026-COM-22288&GEO=2026-COM-22289&GEO=2026-COM-22291&GEO=2026-COM-22293&GEO=2026-COM-22294&GEO=2026-COM-22295&GEO=2026-COM-22296&GEO=2026-COM-22299&GEO=2026-COM-22300&GEO=2026-COM-22302&GEO=2026-COM-22304&GEO=2026-COM-22305&GEO=2026-COM-22306&GEO=2026-COM-22307&GEO=2026-COM-22308&GEO=2026-COM-22310&GEO=2026-COM-22311&GEO=2026-COM-22312&GEO=2026-COM-22313&GEO=2026-COM-22314&GEO=2026-COM-22315&GEO=2026-COM-22316&GEO=2026-COM-22317&GEO=2026-COM-22318&GEO=2026-COM-22319&GEO=2026-COM-22320&GEO=2026-COM-22321&GEO=2026-COM-22322&GEO=2026-COM-22323&GEO=2026-COM-22324&GEO=2026-COM-22325&GEO=2026-COM-22326&GEO=2026-COM-22327&GEO=2026-COM-22328&GEO=2026-COM-22330&GEO=2026-COM-22331&GEO=2026-COM-22332&GEO=2026-COM-22333&GEO=2026-COM-22334&GEO=2026-COM-22335&GEO=2026-COM-22337&GEO=2026-COM-22338&GEO=2026-COM-22339&GEO=2026-COM-22340&GEO=2026-COM-22341&GEO=2026-COM-22342",
+    "sha256": "3e569f788d5872b75384a48bed61b7678e98da65f265a87376a401c4acde28b0",
+    "bytes": 38462,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0300.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-22343&GEO=2026-COM-22344&GEO=2026-COM-22345&GEO=2026-COM-22346&GEO=2026-COM-22347&GEO=2026-COM-22348&GEO=2026-COM-22349&GEO=2026-COM-22350&GEO=2026-COM-22351&GEO=2026-COM-22352&GEO=2026-COM-22353&GEO=2026-COM-22354&GEO=2026-COM-22356&GEO=2026-COM-22358&GEO=2026-COM-22359&GEO=2026-COM-22360&GEO=2026-COM-22361&GEO=2026-COM-22362&GEO=2026-COM-22363&GEO=2026-COM-22364&GEO=2026-COM-22365&GEO=2026-COM-22366&GEO=2026-COM-22368&GEO=2026-COM-22369&GEO=2026-COM-22370&GEO=2026-COM-22371&GEO=2026-COM-22372&GEO=2026-COM-22373&GEO=2026-COM-22375&GEO=2026-COM-22376&GEO=2026-COM-22377&GEO=2026-COM-22378&GEO=2026-COM-22379&GEO=2026-COM-22380&GEO=2026-COM-22381&GEO=2026-COM-22383&GEO=2026-COM-22384&GEO=2026-COM-22385&GEO=2026-COM-22386&GEO=2026-COM-22387&GEO=2026-COM-22388&GEO=2026-COM-22389&GEO=2026-COM-22390&GEO=2026-COM-22391&GEO=2026-COM-29001&GEO=2026-COM-29002&GEO=2026-COM-29003&GEO=2026-COM-29004&GEO=2026-COM-29005&GEO=2026-COM-29006&GEO=2026-COM-29007&GEO=2026-COM-29008&GEO=2026-COM-29010&GEO=2026-COM-29011&GEO=2026-COM-29012&GEO=2026-COM-29013&GEO=2026-COM-29014&GEO=2026-COM-29015&GEO=2026-COM-29016&GEO=2026-COM-29017&GEO=2026-COM-29018&GEO=2026-COM-29019&GEO=2026-COM-29020&GEO=2026-COM-29021&GEO=2026-COM-29022&GEO=2026-COM-29023&GEO=2026-COM-29024&GEO=2026-COM-29025&GEO=2026-COM-29026&GEO=2026-COM-29027&GEO=2026-COM-29028&GEO=2026-COM-29029&GEO=2026-COM-29030&GEO=2026-COM-29031&GEO=2026-COM-29032&GEO=2026-COM-29033&GEO=2026-COM-29034&GEO=2026-COM-29035&GEO=2026-COM-29036&GEO=2026-COM-29037&GEO=2026-COM-29038&GEO=2026-COM-29039&GEO=2026-COM-29040&GEO=2026-COM-29041&GEO=2026-COM-29042&GEO=2026-COM-29043&GEO=2026-COM-29044&GEO=2026-COM-29045&GEO=2026-COM-29046&GEO=2026-COM-29047&GEO=2026-COM-29048&GEO=2026-COM-29049&GEO=2026-COM-29051&GEO=2026-COM-29053&GEO=2026-COM-29054&GEO=2026-COM-29055&GEO=2026-COM-29056&GEO=2026-COM-29057&GEO=2026-COM-29058&GEO=2026-COM-29059",
+    "sha256": "d49f73cbbe1f726769ca1ac3d30463eec63ef001490a2a764d1b3872b8a2bbd5",
+    "bytes": 38430,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0400.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-29060&GEO=2026-COM-29061&GEO=2026-COM-29062&GEO=2026-COM-29063&GEO=2026-COM-29064&GEO=2026-COM-29065&GEO=2026-COM-29066&GEO=2026-COM-29067&GEO=2026-COM-29068&GEO=2026-COM-29069&GEO=2026-COM-29070&GEO=2026-COM-29071&GEO=2026-COM-29072&GEO=2026-COM-29073&GEO=2026-COM-29074&GEO=2026-COM-29075&GEO=2026-COM-29076&GEO=2026-COM-29077&GEO=2026-COM-29078&GEO=2026-COM-29079&GEO=2026-COM-29080&GEO=2026-COM-29081&GEO=2026-COM-29082&GEO=2026-COM-29083&GEO=2026-COM-29084&GEO=2026-COM-29085&GEO=2026-COM-29086&GEO=2026-COM-29087&GEO=2026-COM-29089&GEO=2026-COM-29090&GEO=2026-COM-29091&GEO=2026-COM-29093&GEO=2026-COM-29094&GEO=2026-COM-29095&GEO=2026-COM-29097&GEO=2026-COM-29098&GEO=2026-COM-29099&GEO=2026-COM-29100&GEO=2026-COM-29101&GEO=2026-COM-29102&GEO=2026-COM-29103&GEO=2026-COM-29104&GEO=2026-COM-29105&GEO=2026-COM-29106&GEO=2026-COM-29107&GEO=2026-COM-29108&GEO=2026-COM-29109&GEO=2026-COM-29110&GEO=2026-COM-29111&GEO=2026-COM-29112&GEO=2026-COM-29113&GEO=2026-COM-29114&GEO=2026-COM-29115&GEO=2026-COM-29116&GEO=2026-COM-29117&GEO=2026-COM-29119&GEO=2026-COM-29120&GEO=2026-COM-29122&GEO=2026-COM-29123&GEO=2026-COM-29124&GEO=2026-COM-29125&GEO=2026-COM-29126&GEO=2026-COM-29128&GEO=2026-COM-29130&GEO=2026-COM-29131&GEO=2026-COM-29132&GEO=2026-COM-29133&GEO=2026-COM-29134&GEO=2026-COM-29135&GEO=2026-COM-29136&GEO=2026-COM-29137&GEO=2026-COM-29139&GEO=2026-COM-29140&GEO=2026-COM-29141&GEO=2026-COM-29142&GEO=2026-COM-29143&GEO=2026-COM-29144&GEO=2026-COM-29145&GEO=2026-COM-29146&GEO=2026-COM-29147&GEO=2026-COM-29148&GEO=2026-COM-29150&GEO=2026-COM-29151&GEO=2026-COM-29152&GEO=2026-COM-29153&GEO=2026-COM-29155&GEO=2026-COM-29156&GEO=2026-COM-29158&GEO=2026-COM-29159&GEO=2026-COM-29160&GEO=2026-COM-29161&GEO=2026-COM-29162&GEO=2026-COM-29163&GEO=2026-COM-29165&GEO=2026-COM-29166&GEO=2026-COM-29167&GEO=2026-COM-29168&GEO=2026-COM-29169&GEO=2026-COM-29170&GEO=2026-COM-29171",
+    "sha256": "e6b2f7371dd969b2200bb1a1b5fd7a6b4b77b9b22b435ff303a96aee5b258b42",
+    "bytes": 37744,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0500.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-29172&GEO=2026-COM-29173&GEO=2026-COM-29174&GEO=2026-COM-29175&GEO=2026-COM-29176&GEO=2026-COM-29177&GEO=2026-COM-29178&GEO=2026-COM-29179&GEO=2026-COM-29180&GEO=2026-COM-29181&GEO=2026-COM-29182&GEO=2026-COM-29183&GEO=2026-COM-29184&GEO=2026-COM-29185&GEO=2026-COM-29186&GEO=2026-COM-29187&GEO=2026-COM-29188&GEO=2026-COM-29189&GEO=2026-COM-29190&GEO=2026-COM-29191&GEO=2026-COM-29192&GEO=2026-COM-29193&GEO=2026-COM-29195&GEO=2026-COM-29196&GEO=2026-COM-29197&GEO=2026-COM-29198&GEO=2026-COM-29199&GEO=2026-COM-29201&GEO=2026-COM-29202&GEO=2026-COM-29204&GEO=2026-COM-29205&GEO=2026-COM-29206&GEO=2026-COM-29207&GEO=2026-COM-29208&GEO=2026-COM-29209&GEO=2026-COM-29210&GEO=2026-COM-29211&GEO=2026-COM-29212&GEO=2026-COM-29213&GEO=2026-COM-29214&GEO=2026-COM-29215&GEO=2026-COM-29216&GEO=2026-COM-29217&GEO=2026-COM-29218&GEO=2026-COM-29220&GEO=2026-COM-29221&GEO=2026-COM-29222&GEO=2026-COM-29224&GEO=2026-COM-29225&GEO=2026-COM-29226&GEO=2026-COM-29227&GEO=2026-COM-29228&GEO=2026-COM-29229&GEO=2026-COM-29230&GEO=2026-COM-29232&GEO=2026-COM-29233&GEO=2026-COM-29234&GEO=2026-COM-29235&GEO=2026-COM-29236&GEO=2026-COM-29237&GEO=2026-COM-29238&GEO=2026-COM-29239&GEO=2026-COM-29240&GEO=2026-COM-29241&GEO=2026-COM-29243&GEO=2026-COM-29244&GEO=2026-COM-29245&GEO=2026-COM-29246&GEO=2026-COM-29247&GEO=2026-COM-29248&GEO=2026-COM-29249&GEO=2026-COM-29250&GEO=2026-COM-29251&GEO=2026-COM-29252&GEO=2026-COM-29254&GEO=2026-COM-29255&GEO=2026-COM-29256&GEO=2026-COM-29257&GEO=2026-COM-29259&GEO=2026-COM-29260&GEO=2026-COM-29261&GEO=2026-COM-29262&GEO=2026-COM-29263&GEO=2026-COM-29264&GEO=2026-COM-29265&GEO=2026-COM-29266&GEO=2026-COM-29267&GEO=2026-COM-29268&GEO=2026-COM-29269&GEO=2026-COM-29270&GEO=2026-COM-29271&GEO=2026-COM-29272&GEO=2026-COM-29273&GEO=2026-COM-29274&GEO=2026-COM-29275&GEO=2026-COM-29276&GEO=2026-COM-29277&GEO=2026-COM-29278&GEO=2026-COM-29279&GEO=2026-COM-29280",
+    "sha256": "e25bb82247f70a32e321d8c497a87e8ac9423de6867dba33912ab6044ea1ed86",
+    "bytes": 38462,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0600.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-29281&GEO=2026-COM-29282&GEO=2026-COM-29284&GEO=2026-COM-29285&GEO=2026-COM-29286&GEO=2026-COM-29287&GEO=2026-COM-29288&GEO=2026-COM-29289&GEO=2026-COM-29290&GEO=2026-COM-29291&GEO=2026-COM-29292&GEO=2026-COM-29293&GEO=2026-COM-29294&GEO=2026-COM-29295&GEO=2026-COM-29296&GEO=2026-COM-29297&GEO=2026-COM-29298&GEO=2026-COM-29299&GEO=2026-COM-29300&GEO=2026-COM-29301&GEO=2026-COM-29302&GEO=2026-COM-35001&GEO=2026-COM-35002&GEO=2026-COM-35003&GEO=2026-COM-35004&GEO=2026-COM-35005&GEO=2026-COM-35006&GEO=2026-COM-35007&GEO=2026-COM-35008&GEO=2026-COM-35009&GEO=2026-COM-35010&GEO=2026-COM-35012&GEO=2026-COM-35013&GEO=2026-COM-35014&GEO=2026-COM-35015&GEO=2026-COM-35016&GEO=2026-COM-35017&GEO=2026-COM-35018&GEO=2026-COM-35019&GEO=2026-COM-35021&GEO=2026-COM-35022&GEO=2026-COM-35023&GEO=2026-COM-35024&GEO=2026-COM-35025&GEO=2026-COM-35026&GEO=2026-COM-35027&GEO=2026-COM-35028&GEO=2026-COM-35029&GEO=2026-COM-35030&GEO=2026-COM-35031&GEO=2026-COM-35032&GEO=2026-COM-35033&GEO=2026-COM-35034&GEO=2026-COM-35035&GEO=2026-COM-35037&GEO=2026-COM-35038&GEO=2026-COM-35039&GEO=2026-COM-35040&GEO=2026-COM-35041&GEO=2026-COM-35042&GEO=2026-COM-35044&GEO=2026-COM-35045&GEO=2026-COM-35046&GEO=2026-COM-35047&GEO=2026-COM-35049&GEO=2026-COM-35050&GEO=2026-COM-35051&GEO=2026-COM-35052&GEO=2026-COM-35054&GEO=2026-COM-35055&GEO=2026-COM-35056&GEO=2026-COM-35057&GEO=2026-COM-35058&GEO=2026-COM-35059&GEO=2026-COM-35060&GEO=2026-COM-35061&GEO=2026-COM-35062&GEO=2026-COM-35063&GEO=2026-COM-35064&GEO=2026-COM-35065&GEO=2026-COM-35066&GEO=2026-COM-35067&GEO=2026-COM-35068&GEO=2026-COM-35069&GEO=2026-COM-35070&GEO=2026-COM-35071&GEO=2026-COM-35072&GEO=2026-COM-35075&GEO=2026-COM-35076&GEO=2026-COM-35077&GEO=2026-COM-35078&GEO=2026-COM-35079&GEO=2026-COM-35080&GEO=2026-COM-35081&GEO=2026-COM-35082&GEO=2026-COM-35084&GEO=2026-COM-35085&GEO=2026-COM-35086&GEO=2026-COM-35087&GEO=2026-COM-35088",
+    "sha256": "e38068ce4e7c235d0288ed9c6b8d60cff527ab3dbb614cb847b1d50e3f549fe2",
+    "bytes": 38430,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0700.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-35089&GEO=2026-COM-35090&GEO=2026-COM-35091&GEO=2026-COM-35092&GEO=2026-COM-35093&GEO=2026-COM-35094&GEO=2026-COM-35095&GEO=2026-COM-35096&GEO=2026-COM-35097&GEO=2026-COM-35098&GEO=2026-COM-35099&GEO=2026-COM-35101&GEO=2026-COM-35102&GEO=2026-COM-35103&GEO=2026-COM-35104&GEO=2026-COM-35105&GEO=2026-COM-35106&GEO=2026-COM-35107&GEO=2026-COM-35108&GEO=2026-COM-35109&GEO=2026-COM-35110&GEO=2026-COM-35111&GEO=2026-COM-35114&GEO=2026-COM-35115&GEO=2026-COM-35116&GEO=2026-COM-35117&GEO=2026-COM-35118&GEO=2026-COM-35119&GEO=2026-COM-35120&GEO=2026-COM-35121&GEO=2026-COM-35122&GEO=2026-COM-35123&GEO=2026-COM-35124&GEO=2026-COM-35125&GEO=2026-COM-35126&GEO=2026-COM-35127&GEO=2026-COM-35128&GEO=2026-COM-35130&GEO=2026-COM-35131&GEO=2026-COM-35132&GEO=2026-COM-35133&GEO=2026-COM-35134&GEO=2026-COM-35135&GEO=2026-COM-35136&GEO=2026-COM-35137&GEO=2026-COM-35138&GEO=2026-COM-35139&GEO=2026-COM-35140&GEO=2026-COM-35141&GEO=2026-COM-35142&GEO=2026-COM-35143&GEO=2026-COM-35144&GEO=2026-COM-35145&GEO=2026-COM-35146&GEO=2026-COM-35148&GEO=2026-COM-35149&GEO=2026-COM-35150&GEO=2026-COM-35151&GEO=2026-COM-35152&GEO=2026-COM-35153&GEO=2026-COM-35154&GEO=2026-COM-35155&GEO=2026-COM-35156&GEO=2026-COM-35157&GEO=2026-COM-35159&GEO=2026-COM-35160&GEO=2026-COM-35161&GEO=2026-COM-35162&GEO=2026-COM-35163&GEO=2026-COM-35164&GEO=2026-COM-35165&GEO=2026-COM-35166&GEO=2026-COM-35167&GEO=2026-COM-35168&GEO=2026-COM-35169&GEO=2026-COM-35170&GEO=2026-COM-35171&GEO=2026-COM-35172&GEO=2026-COM-35173&GEO=2026-COM-35174&GEO=2026-COM-35175&GEO=2026-COM-35176&GEO=2026-COM-35177&GEO=2026-COM-35178&GEO=2026-COM-35179&GEO=2026-COM-35180&GEO=2026-COM-35181&GEO=2026-COM-35183&GEO=2026-COM-35184&GEO=2026-COM-35185&GEO=2026-COM-35186&GEO=2026-COM-35187&GEO=2026-COM-35188&GEO=2026-COM-35189&GEO=2026-COM-35190&GEO=2026-COM-35191&GEO=2026-COM-35192&GEO=2026-COM-35193&GEO=2026-COM-35194&GEO=2026-COM-35195",
+    "sha256": "0e599e2a3b648f5c4a3bd0bed7ba236a7914919707711864b8b971a47fcf37fb",
+    "bytes": 38462,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0800.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-35196&GEO=2026-COM-35197&GEO=2026-COM-35198&GEO=2026-COM-35199&GEO=2026-COM-35200&GEO=2026-COM-35201&GEO=2026-COM-35202&GEO=2026-COM-35203&GEO=2026-COM-35204&GEO=2026-COM-35205&GEO=2026-COM-35206&GEO=2026-COM-35207&GEO=2026-COM-35208&GEO=2026-COM-35210&GEO=2026-COM-35211&GEO=2026-COM-35212&GEO=2026-COM-35214&GEO=2026-COM-35215&GEO=2026-COM-35216&GEO=2026-COM-35217&GEO=2026-COM-35218&GEO=2026-COM-35219&GEO=2026-COM-35220&GEO=2026-COM-35221&GEO=2026-COM-35222&GEO=2026-COM-35223&GEO=2026-COM-35224&GEO=2026-COM-35225&GEO=2026-COM-35226&GEO=2026-COM-35227&GEO=2026-COM-35228&GEO=2026-COM-35229&GEO=2026-COM-35230&GEO=2026-COM-35231&GEO=2026-COM-35232&GEO=2026-COM-35233&GEO=2026-COM-35234&GEO=2026-COM-35235&GEO=2026-COM-35236&GEO=2026-COM-35237&GEO=2026-COM-35238&GEO=2026-COM-35239&GEO=2026-COM-35240&GEO=2026-COM-35241&GEO=2026-COM-35242&GEO=2026-COM-35243&GEO=2026-COM-35244&GEO=2026-COM-35245&GEO=2026-COM-35246&GEO=2026-COM-35247&GEO=2026-COM-35248&GEO=2026-COM-35249&GEO=2026-COM-35250&GEO=2026-COM-35251&GEO=2026-COM-35252&GEO=2026-COM-35253&GEO=2026-COM-35255&GEO=2026-COM-35256&GEO=2026-COM-35257&GEO=2026-COM-35258&GEO=2026-COM-35259&GEO=2026-COM-35260&GEO=2026-COM-35261&GEO=2026-COM-35262&GEO=2026-COM-35263&GEO=2026-COM-35264&GEO=2026-COM-35265&GEO=2026-COM-35266&GEO=2026-COM-35268&GEO=2026-COM-35270&GEO=2026-COM-35271&GEO=2026-COM-35272&GEO=2026-COM-35273&GEO=2026-COM-35274&GEO=2026-COM-35275&GEO=2026-COM-35276&GEO=2026-COM-35277&GEO=2026-COM-35278&GEO=2026-COM-35279&GEO=2026-COM-35280&GEO=2026-COM-35281&GEO=2026-COM-35282&GEO=2026-COM-35283&GEO=2026-COM-35284&GEO=2026-COM-35285&GEO=2026-COM-35286&GEO=2026-COM-35287&GEO=2026-COM-35288&GEO=2026-COM-35289&GEO=2026-COM-35290&GEO=2026-COM-35291&GEO=2026-COM-35292&GEO=2026-COM-35294&GEO=2026-COM-35295&GEO=2026-COM-35296&GEO=2026-COM-35297&GEO=2026-COM-35299&GEO=2026-COM-35300&GEO=2026-COM-35302&GEO=2026-COM-35304",
+    "sha256": "a7e78bf0bd1592cab3c9c2203bc80d7f77b7ef5a2d196ebb69d327cfd6a6714b",
+    "bytes": 38462,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_0900.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-35305&GEO=2026-COM-35306&GEO=2026-COM-35307&GEO=2026-COM-35308&GEO=2026-COM-35309&GEO=2026-COM-35310&GEO=2026-COM-35311&GEO=2026-COM-35312&GEO=2026-COM-35314&GEO=2026-COM-35315&GEO=2026-COM-35316&GEO=2026-COM-35317&GEO=2026-COM-35318&GEO=2026-COM-35319&GEO=2026-COM-35320&GEO=2026-COM-35321&GEO=2026-COM-35322&GEO=2026-COM-35324&GEO=2026-COM-35325&GEO=2026-COM-35326&GEO=2026-COM-35327&GEO=2026-COM-35328&GEO=2026-COM-35329&GEO=2026-COM-35330&GEO=2026-COM-35331&GEO=2026-COM-35332&GEO=2026-COM-35333&GEO=2026-COM-35334&GEO=2026-COM-35335&GEO=2026-COM-35336&GEO=2026-COM-35337&GEO=2026-COM-35338&GEO=2026-COM-35339&GEO=2026-COM-35340&GEO=2026-COM-35342&GEO=2026-COM-35343&GEO=2026-COM-35345&GEO=2026-COM-35346&GEO=2026-COM-35347&GEO=2026-COM-35350&GEO=2026-COM-35351&GEO=2026-COM-35352&GEO=2026-COM-35353&GEO=2026-COM-35354&GEO=2026-COM-35355&GEO=2026-COM-35356&GEO=2026-COM-35357&GEO=2026-COM-35358&GEO=2026-COM-35359&GEO=2026-COM-35360&GEO=2026-COM-35361&GEO=2026-COM-35362&GEO=2026-COM-35363&GEO=2026-COM-56001&GEO=2026-COM-56002&GEO=2026-COM-56003&GEO=2026-COM-56004&GEO=2026-COM-56005&GEO=2026-COM-56006&GEO=2026-COM-56007&GEO=2026-COM-56008&GEO=2026-COM-56009&GEO=2026-COM-56010&GEO=2026-COM-56011&GEO=2026-COM-56012&GEO=2026-COM-56013&GEO=2026-COM-56014&GEO=2026-COM-56015&GEO=2026-COM-56017&GEO=2026-COM-56018&GEO=2026-COM-56019&GEO=2026-COM-56020&GEO=2026-COM-56021&GEO=2026-COM-56022&GEO=2026-COM-56023&GEO=2026-COM-56024&GEO=2026-COM-56025&GEO=2026-COM-56026&GEO=2026-COM-56027&GEO=2026-COM-56028&GEO=2026-COM-56029&GEO=2026-COM-56030&GEO=2026-COM-56031&GEO=2026-COM-56032&GEO=2026-COM-56033&GEO=2026-COM-56034&GEO=2026-COM-56035&GEO=2026-COM-56036&GEO=2026-COM-56039&GEO=2026-COM-56040&GEO=2026-COM-56041&GEO=2026-COM-56042&GEO=2026-COM-56043&GEO=2026-COM-56044&GEO=2026-COM-56045&GEO=2026-COM-56046&GEO=2026-COM-56047&GEO=2026-COM-56048&GEO=2026-COM-56050&GEO=2026-COM-56051",
+    "sha256": "2c81af938cb92c46dd79c81da6cf91e00398570bbff1d11de25f2f2a8354a1a7",
+    "bytes": 38462,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_1000.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-56052&GEO=2026-COM-56053&GEO=2026-COM-56054&GEO=2026-COM-56055&GEO=2026-COM-56056&GEO=2026-COM-56057&GEO=2026-COM-56058&GEO=2026-COM-56060&GEO=2026-COM-56061&GEO=2026-COM-56062&GEO=2026-COM-56063&GEO=2026-COM-56065&GEO=2026-COM-56066&GEO=2026-COM-56067&GEO=2026-COM-56068&GEO=2026-COM-56069&GEO=2026-COM-56070&GEO=2026-COM-56071&GEO=2026-COM-56072&GEO=2026-COM-56073&GEO=2026-COM-56074&GEO=2026-COM-56075&GEO=2026-COM-56076&GEO=2026-COM-56077&GEO=2026-COM-56078&GEO=2026-COM-56079&GEO=2026-COM-56080&GEO=2026-COM-56081&GEO=2026-COM-56082&GEO=2026-COM-56083&GEO=2026-COM-56084&GEO=2026-COM-56085&GEO=2026-COM-56086&GEO=2026-COM-56087&GEO=2026-COM-56088&GEO=2026-COM-56089&GEO=2026-COM-56090&GEO=2026-COM-56091&GEO=2026-COM-56092&GEO=2026-COM-56093&GEO=2026-COM-56094&GEO=2026-COM-56096&GEO=2026-COM-56097&GEO=2026-COM-56098&GEO=2026-COM-56099&GEO=2026-COM-56100&GEO=2026-COM-56101&GEO=2026-COM-56102&GEO=2026-COM-56103&GEO=2026-COM-56104&GEO=2026-COM-56105&GEO=2026-COM-56106&GEO=2026-COM-56107&GEO=2026-COM-56108&GEO=2026-COM-56109&GEO=2026-COM-56110&GEO=2026-COM-56111&GEO=2026-COM-56112&GEO=2026-COM-56113&GEO=2026-COM-56114&GEO=2026-COM-56115&GEO=2026-COM-56116&GEO=2026-COM-56117&GEO=2026-COM-56118&GEO=2026-COM-56119&GEO=2026-COM-56120&GEO=2026-COM-56121&GEO=2026-COM-56122&GEO=2026-COM-56123&GEO=2026-COM-56124&GEO=2026-COM-56125&GEO=2026-COM-56126&GEO=2026-COM-56127&GEO=2026-COM-56128&GEO=2026-COM-56129&GEO=2026-COM-56130&GEO=2026-COM-56131&GEO=2026-COM-56132&GEO=2026-COM-56133&GEO=2026-COM-56134&GEO=2026-COM-56135&GEO=2026-COM-56136&GEO=2026-COM-56137&GEO=2026-COM-56139&GEO=2026-COM-56140&GEO=2026-COM-56141&GEO=2026-COM-56143&GEO=2026-COM-56144&GEO=2026-COM-56145&GEO=2026-COM-56146&GEO=2026-COM-56147&GEO=2026-COM-56148&GEO=2026-COM-56149&GEO=2026-COM-56151&GEO=2026-COM-56152&GEO=2026-COM-56153&GEO=2026-COM-56154&GEO=2026-COM-56155&GEO=2026-COM-56156&GEO=2026-COM-56157",
+    "sha256": "9ab6b019eb83e61159f3fc0525ab397f3d9ec15388481bd26a48c65234eca079",
+    "bytes": 38430,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_1100.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-56158&GEO=2026-COM-56159&GEO=2026-COM-56160&GEO=2026-COM-56161&GEO=2026-COM-56162&GEO=2026-COM-56163&GEO=2026-COM-56164&GEO=2026-COM-56165&GEO=2026-COM-56166&GEO=2026-COM-56167&GEO=2026-COM-56168&GEO=2026-COM-56169&GEO=2026-COM-56170&GEO=2026-COM-56171&GEO=2026-COM-56172&GEO=2026-COM-56173&GEO=2026-COM-56174&GEO=2026-COM-56175&GEO=2026-COM-56176&GEO=2026-COM-56177&GEO=2026-COM-56178&GEO=2026-COM-56179&GEO=2026-COM-56180&GEO=2026-COM-56181&GEO=2026-COM-56182&GEO=2026-COM-56184&GEO=2026-COM-56185&GEO=2026-COM-56186&GEO=2026-COM-56188&GEO=2026-COM-56189&GEO=2026-COM-56190&GEO=2026-COM-56191&GEO=2026-COM-56193&GEO=2026-COM-56194&GEO=2026-COM-56195&GEO=2026-COM-56196&GEO=2026-COM-56197&GEO=2026-COM-56198&GEO=2026-COM-56199&GEO=2026-COM-56200&GEO=2026-COM-56201&GEO=2026-COM-56202&GEO=2026-COM-56203&GEO=2026-COM-56204&GEO=2026-COM-56205&GEO=2026-COM-56206&GEO=2026-COM-56207&GEO=2026-COM-56208&GEO=2026-COM-56209&GEO=2026-COM-56210&GEO=2026-COM-56211&GEO=2026-COM-56212&GEO=2026-COM-56213&GEO=2026-COM-56214&GEO=2026-COM-56215&GEO=2026-COM-56216&GEO=2026-COM-56218&GEO=2026-COM-56219&GEO=2026-COM-56220&GEO=2026-COM-56221&GEO=2026-COM-56222&GEO=2026-COM-56223&GEO=2026-COM-56224&GEO=2026-COM-56225&GEO=2026-COM-56226&GEO=2026-COM-56227&GEO=2026-COM-56228&GEO=2026-COM-56229&GEO=2026-COM-56230&GEO=2026-COM-56231&GEO=2026-COM-56232&GEO=2026-COM-56233&GEO=2026-COM-56234&GEO=2026-COM-56236&GEO=2026-COM-56237&GEO=2026-COM-56238&GEO=2026-COM-56239&GEO=2026-COM-56240&GEO=2026-COM-56241&GEO=2026-COM-56242&GEO=2026-COM-56243&GEO=2026-COM-56244&GEO=2026-COM-56245&GEO=2026-COM-56246&GEO=2026-COM-56247&GEO=2026-COM-56248&GEO=2026-COM-56249&GEO=2026-COM-56250&GEO=2026-COM-56251&GEO=2026-COM-56252&GEO=2026-COM-56253&GEO=2026-COM-56254&GEO=2026-COM-56255&GEO=2026-COM-56256&GEO=2026-COM-56257&GEO=2026-COM-56258&GEO=2026-COM-56259&GEO=2026-COM-56260&GEO=2026-COM-56261&GEO=2026-COM-56262",
+    "sha256": "d3e6e054cf2246c922e59e4896e16125ef56b40f3b4c257f15598c6049a0882d",
+    "bytes": 38462,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "DS_FILOSOFI_CC_communes_1200.json",
+    "url": "https://api.insee.fr/melodi/data/DS_FILOSOFI_CC?FILOSOFI_MEASURE=MED_SL&GEO=2026-COM-56263&GEO=2026-COM-56264",
+    "sha256": "6d423868410c415bbe02a566756d0805cf6ffe7209ebe829d1f742b853936d38",
+    "bytes": 1418,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "id": "mesr_atlas",
+  "title": "Atlas régional : effectifs d'étudiants inscrits",
+  "publisher": "Ministère de l'Enseignement supérieur et de la Recherche",
+  "homepage": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-atlas_regional-effectifs-d-etudiants-inscrits/",
+  "license": "Licence Ouverte Etalab 2.0",
+  "vintage": "2025-26",
+  "description": "Étudiants inscrits par commune d'implantation.",
+  "used_for": "Science",
+  "files": [
+   {
+    "file": "etudiants_bretagne_2025-26.json",
+    "url": "https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-atlas_regional-effectifs-d-etudiants-inscrits/exports/json?select=geo_id%2Cgeo_nom%2Ceffectif&where=reg_id%3D%22R53%22+and+niveau_geographique%3D%22Commune%22+and+annee_universitaire%3D%222025-26%22+and+regroupement%3D%22TOTAL%22",
+    "sha256": "5b556e43960f210f516e174e9bb9f85b47c77b458d4a2e7daeb71259b66cf7cf",
+    "bytes": 12928,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "id": "merimee",
+  "title": "Immeubles protégés au titre des monuments historiques (base Mérimée)",
+  "publisher": "Ministère de la Culture",
+  "homepage": "https://www.data.gouv.fr/datasets/immeubles-proteges-au-titre-des-monuments-historiques",
+  "license": "Licence Ouverte Etalab 2.0",
+  "vintage": "mise à jour 2026",
+  "description": "Monuments classés et inscrits, avec commune et date de protection.",
+  "used_for": "Culture, Merveilles",
+  "files": [
+   {
+    "file": "merimee.csv",
+    "url": "https://ministere-culture.s3.sbg.io.cloud.ovh.net/POP/merimee.csv",
+    "sha256": "8d04163cb0b213128d4c107688ff9f15449ec574180942e33f141177b67e96a0",
+    "bytes": 100222717,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "id": "urssaf",
+  "title": "Établissements employeurs et effectifs salariés du secteur privé par commune × APE",
+  "publisher": "URSSAF",
+  "homepage": "https://www.data.gouv.fr/datasets/nombre-detablissements-employeurs-et-effectifs-salaries-du-secteur-prive-par-commune-x-ape-au-31-12-depuis-2006",
+  "license": "ODbL",
+  "vintage": "2024",
+  "description": "Effectifs salariés au 31 décembre par commune et code APE (NAF rév. 2).",
+  "used_for": "Districts (indice de spécialisation)",
+  "files": [
+   {
+    "file": "effectifs_commune_ape_bretagne_2024.json",
+    "url": "https://open.urssaf.fr/api/explore/v2.1/catalog/datasets/etablissements-et-effectifs-salaries-au-niveau-commune-x-ape-last/exports/json?select=code_commune%2Ccode_ape%2Ceffectifs_salaries_2024&where=code_region%3D%2253%22",
+    "sha256": "d44d22a8d9b7ea7ba29ac7dd0fa1b189e8817111583edab530c7b6d212b655be",
+    "bytes": 5249095,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ }
+]

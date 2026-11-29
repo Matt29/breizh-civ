@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "vintage": {
+  "landmarks": "Base Mérimée (Ministère de la Culture)"
+ },
+ "sources": [
+  "merimee"
+ ],
+ "rules": [
+  {
+   "id": "liste_1840",
+   "kind": "landmark",
+   "kinds": [
+    "landmark"
+   ],
+   "year": 1840,
+   "text": "Les monuments bretons classés dès la première liste des monuments historiques (1840, dressée sous Prosper Mérimée), d'après la base Mérimée : un par commune (le premier dans l'ordre des références), avec des coordonnées publiées. Une règle d'ancienneté, pas de fréquentation : des sites protégés plus tard, comme les alignements de Carnac, n'y figurent pas."
+  }
+ ],
+ "national": {
+  "monuments": 1135
+ },
+ "wonders": [
+  {
+   "id": "mh-PA00089068",
+   "name": "Site gallo-romain du Haut-Bécherel - Temple de Mars",
+   "short": "Site gallo-romain du Haut-Bécherel - Temple de Mars (Corseul)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 1,
+   "motif": "rotunda",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00089068",
+    "protection": "1840 : classé MH ; 1997/02/24 : classé MH",
+    "epoque": "Gallo-romain;milieu 1er siècle;16e siècle"
+   },
+   "x": 5213.0,
+   "y": 1613.8,
+   "cell": 7516,
+   "cells": null,
+   "county": "22048",
+   "cbsa": "187",
+   "state": "22",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00090544",
+   "name": "Ancienne cathédrale Saint-Samson",
+   "short": "Ancienne cathédrale Saint-Samson (Dol-de-Bretagne)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 2,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00090544",
+    "protection": "1840 : classé MH",
+    "epoque": "13e siècle;14e siècle;15e siècle;16e siècle"
+   },
+   "x": 5849.8,
+   "y": 1462.8,
+   "cell": 6843,
+   "cells": null,
+   "county": "35095",
+   "cbsa": "088",
+   "state": "35",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00090553",
+   "name": "Dolmen dit La Roche-aux-Fées",
+   "short": "Dolmen dit La Roche-aux-Fées (Essé)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 3,
+   "motif": "mound",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00090553",
+    "protection": "1840 : classé MH",
+    "epoque": "Néolithique"
+   },
+   "x": 6326.5,
+   "y": 2971.3,
+   "cell": 13734,
+   "cells": null,
+   "county": "35108",
+   "cbsa": "013",
+   "state": "35",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00091251",
+   "name": "Église Notre-Dame-de-Quelven et abords",
+   "short": "Église Notre-Dame-de-Quelven et abords (Guern)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 4,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00091251",
+    "protection": "1840 : classé MH ; 2014/01/20 : classé MH",
+    "epoque": "15e siècle;17e siècle"
+   },
+   "x": 3669.0,
+   "y": 2572.4,
+   "cell": 11952,
+   "cells": null,
+   "county": "56076",
+   "cbsa": "207",
+   "state": "56",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00090613",
+   "name": "Chapelle Sainte-Agathe",
+   "short": "Chapelle Sainte-Agathe (Langon)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 5,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00090613",
+    "protection": "1840 : classé MH",
+    "epoque": "3e siècle;12e siècle"
+   },
+   "x": 5578.2,
+   "y": 3448.1,
+   "cell": 15953,
+   "cells": null,
+   "county": "35145",
+   "cbsa": "188",
+   "state": "35",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00089953",
+   "name": "Église ou basilique Notre-Dame",
+   "short": "Église ou basilique Notre-Dame (Le Folgoët)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 6,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00089953",
+    "protection": "1840 : classé MH",
+    "epoque": "2e moitié 14e siècle;2e quart 15e siècle;17e siècle"
+   },
+   "x": 1742.9,
+   "y": 1123.7,
+   "cell": 5200,
+   "cells": null,
+   "county": "29055",
+   "cbsa": "032",
+   "state": "29",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00090272",
+   "name": "Église Notre-Dame de Lambader",
+   "short": "Église Notre-Dame de Lambader (Plouvorn)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 7,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00090272",
+    "protection": "1840 : classé MH",
+    "epoque": "16e siècle"
+   },
+   "x": 2207.0,
+   "y": 1137.0,
+   "cell": 5211,
+   "cells": null,
+   "county": "29210",
+   "cbsa": "289",
+   "state": "29",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00091506",
+   "name": "Église Saint-Armel",
+   "short": "Église Saint-Armel (Ploërmel)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 8,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00091506",
+    "protection": "1840 : classé MH",
+    "epoque": "15e siècle"
+   },
+   "x": 4723.5,
+   "y": 2882.5,
+   "cell": 13353,
+   "cells": null,
+   "county": "56165",
+   "cbsa": "255",
+   "state": "56",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00090381",
+   "name": "Église Sainte-Croix",
+   "short": "Église Sainte-Croix (Quimperlé)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 9,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00090381",
+    "protection": "1840 : classé MH ; 1926/12/02 : inscrit MH",
+    "epoque": "11e siècle;17e siècle;18e siècle"
+   },
+   "x": 2862.4,
+   "y": 2886.0,
+   "cell": 13310,
+   "cells": null,
+   "county": "29233",
+   "cbsa": "214",
+   "state": "29",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00091674",
+   "name": "Église Saint-Gildas",
+   "short": "Église Saint-Gildas (Saint-Gildas-de-Rhuys)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 10,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00091674",
+    "protection": "1840 : classé MH",
+    "epoque": "Moyen Age;17e siècle"
+   },
+   "x": 3934.5,
+   "y": 3868.4,
+   "cell": 17807,
+   "cells": null,
+   "county": "56214",
+   "cbsa": null,
+   "state": "56",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00090425",
+   "name": "Ancienne cathédrale Saint-Paul-Aurélien",
+   "short": "Ancienne cathédrale Saint-Paul-Aurélien (Saint-Pol-de-Léon)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 11,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00090425",
+    "protection": "1840 : classé MH",
+    "epoque": "12e siècle;13e siècle;14e siècle;15e siècle;16e siècle"
+   },
+   "x": 2323.9,
+   "y": 876.7,
+   "cell": 4009,
+   "cells": null,
+   "county": "29259",
+   "cbsa": "296",
+   "state": "29",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00091728",
+   "name": "Ruines du château de Suscinio",
+   "short": "Ruines du château de Suscinio (Sarzeau)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 12,
+   "motif": "brickhall",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00091728",
+    "protection": "1840 : classé MH",
+    "epoque": "13e siècle;2e moitié 14e siècle"
+   },
+   "x": 4116.0,
+   "y": 3850.5,
+   "cell": 17811,
+   "cells": null,
+   "county": "56240",
+   "cbsa": null,
+   "state": "56",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00089701",
+   "name": "Ancienne cathédrale Saint-Tugdual et cloître",
+   "short": "Ancienne cathédrale Saint-Tugdual et cloître (Tréguier)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 13,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00089701",
+    "protection": "1840 : classé MH",
+    "epoque": "12e siècle;13e siècle;14e siècle;15e siècle;16e siècle"
+   },
+   "x": 3543.3,
+   "y": 730.5,
+   "cell": 3522,
+   "cells": null,
+   "county": "22362",
+   "cbsa": "668",
+   "state": "22",
+   "curated": false
+  },
+  {
+   "id": "mh-PA00090899",
+   "name": "Église Notre-Dame",
+   "short": "Église Notre-Dame (Vitré)",
+   "kind": "landmark",
+   "rule": "liste_1840",
+   "rank": 14,
+   "motif": "spire",
+   "metrics": {
+    "designated": 1840,
+    "reference": "PA00090899",
+    "protection": "1840 : classé MH",
+    "epoque": "15e siècle;16e siècle"
+   },
+   "x": 6662.8,
+   "y": 2535.6,
+   "cell": 11850,
+   "cells": null,
+   "county": "35360",
+   "cbsa": "169",
+   "state": "35",
+   "curated": false
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "vintage": "INSEE recensement 2023",
+ "year": 2023,
+ "gdp_vintage": null,
+ "name": "Bretagne",
+ "nation": {
+  "population": 3449370,
+  "employed": 1432831,
+  "yields": {
+   "food": 55609,
+   "production": 190404,
+   "gold": 26240.0,
+   "science": 150781,
+   "culture": 3240
+  },
+  "jobs": {
+   "agriculture": 55609,
+   "industry": 190404,
+   "construction": 102237,
+   "services": 631966,
+   "public": 452616
+  },
+  "median_income": 26240.0,
+  "median_rent": null,
+  "home_value": null,
+  "unemployment": null,
+  "rent_burden": null,
+  "gdp": null,
+  "gdp_year": null,
+  "gdp_by_industry": null,
+  "gdp_undisclosed": null,
+  "gdp_estimated": null,
+  "growth": null,
+  "growth_years": null
+ },
+ "yields": [
+  {
+   "key": "food",
+   "icon": "y-food",
+   "emoji": "🌾",
+   "label": "Nourriture",
+   "color": "#7fbf3f",
+   "unit": "workers",
+   "industries": [
+    "agriculture"
+   ],
+   "description": "Emplois dans l'agriculture, la sylviculture et la pêche, comptés au lieu de travail (INSEE, recensement 2023)."
+  },
+  {
+   "key": "production",
+   "icon": "y-production",
+   "emoji": "⚙️",
+   "label": "Production",
+   "color": "#d9823b",
+   "unit": "workers",
+   "industries": [
+    "industry"
+   ],
+   "description": "Emplois dans l'industrie, agroalimentaire compris, comptés au lieu de travail (INSEE, recensement 2023)."
+  },
+  {
+   "key": "gold",
+   "icon": "y-gold",
+   "emoji": "💰",
+   "label": "Or",
+   "color": "#f2c94c",
+   "unit": "eur",
+   "industries": [],
+   "description": "Niveau de vie médian, en euros par an et par unité de consommation (INSEE Filosofi 2023). C'est un revenu par personne, pas une richesse totale : une petite aire aisée peut dépasser une grande."
+  },
+  {
+   "key": "science",
+   "icon": "y-science",
+   "emoji": "🔬",
+   "label": "Science",
+   "color": "#4fa3e0",
+   "unit": "students",
+   "industries": [],
+   "description": "Étudiants inscrits dans l'enseignement supérieur dans les communes de l'aire (MESR, atlas régional 2025-26)."
+  },
+  {
+   "key": "culture",
+   "icon": "y-culture",
+   "emoji": "🎭",
+   "label": "Culture",
+   "color": "#b07ce0",
+   "unit": "monuments",
+   "industries": [],
+   "description": "Immeubles protégés au titre des monuments historiques dans les communes de l'aire (base Mérimée)."
+  }
+ ],
+ "industries": {
+  "agriculture": "Agriculture, sylviculture et pêche",
+  "industry": "Industrie",
+  "construction": "Construction",
+  "services": "Services principalement marchands",
+  "public": "Administration publique, enseignement, santé, action sociale"
+ },
+ "gdp_industries": {}
+}
