@@ -17,6 +17,8 @@ export function showCellTooltip(mx, my, w, i, lens, showResources = true) {
   if (wt) {
     const depth = raw.elev[i] < 0 ? ` <span class="muted">· ${int(-raw.elev[i])} m de profondeur</span>` : "";
     lines.push(`<b>${esc(nameOf(w.tables.water, wt) || "Eau")}</b>${depth}`);
+    const cur = raw.current_max?.[i];
+    if (cur != null) lines.push(`Courant max <b>${(cur * 1.9438).toFixed(1).replace(".", ",")} nœuds</b> <span class="muted">· vives-eaux, coef. 95</span>`);
   } else {
     const cover = w.cover[i] > 0 ? nameOf(w.tables.cover, w.cover[i]) : null;
     const relief = w.relief[i] > 0 ? nameOf(w.tables.relief, w.relief[i]) : null;
@@ -27,7 +29,7 @@ export function showCellTooltip(mx, my, w, i, lens, showResources = true) {
   if (o >= 0) {
     const county = raw.county[i] >= 0 ? raw.counties[raw.county[i]].name + ", " : "";
     lines.push(`${esc(county)}${esc(raw.states[o].name)}`);
-    if (lens) lines.push(`${glyph(lens, 13)} ${esc(lens.name)}: <b>${formatLensValue(lens, lens.values[i])}</b>`);
+    if (lens && !lens.sea) lines.push(`${glyph(lens, 13)} ${esc(lens.name)}: <b>${formatLensValue(lens, lens.values[i])}</b>`);
   } else if (o === FOREIGN) {
     lines.push(`<span class="muted">Hors des frontières (non cartographié)</span>`);
   }

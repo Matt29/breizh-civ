@@ -189,7 +189,7 @@ export function initLensDock(opts) {
     let n = 0;
     for (let i = 0; i < lens.values.length; i++) {
       const v = lens.values[i];
-      if (v == null || owner[i] < 0) continue;
+      if (v == null || (lens.sea ? owner[i] !== -1 : owner[i] < 0)) continue; // a sea lens covers the sea only
       const tv = t(v);
       if (!Number.isFinite(tv)) continue;
       counts[Math.max(0, Math.min(BINS - 1, Math.floor(tv * BINS)))]++;

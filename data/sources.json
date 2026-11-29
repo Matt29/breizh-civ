@@ -176,6 +176,67 @@
   ]
  },
  {
+  "id": "shom_homonim",
+  "title": "MNT bathymétrique de façade Atlantique (projet HOMONIM)",
+  "publisher": "Shom",
+  "homepage": "https://diffusion.shom.fr/produits/bathymetrie/mnt-facade-atl-homonim.html",
+  "license": "Licence Ouverte Etalab (v1.0 dans la fiche du Shom, v2.0 sur data.gouv.fr)",
+  "vintage": "2015",
+  "citation": "SHOM,2015. MNT Bathymétrique de façade Atlantique (Projet Homonim). http://dx.doi.org/10.17183/MNT_ATL100m_HOMONIM_WGS84",
+  "description": "Profondeur à 0,001° (~111 m), référence verticale niveau moyen des mers (NM), rééchantillonnée sur la grille de 100 m de la carte. Source : SHOM,2015. MNT Bathymétrique de façade Atlantique (Projet Homonim). http://dx.doi.org/10.17183/MNT_ATL100m_HOMONIM_WGS84",
+  "used_for": "Profondeur moyenne des cases de mer, côte (moins de 20 m de fond)",
+  "files": [
+   {
+    "file": "MNT_FACADE_ATLANTIQUE_HOMONIM_NM.7z",
+    "url": "https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/MNT_ATL100m_HOMONIM_PBMA_4326_PACK_DL/prepackage/MNT_FACADE_ATLANTIQUE_HOMONIM_NM/file/MNT_FACADE_ATLANTIQUE_HOMONIM_NM.7z",
+    "sha256": "b56b7d31d74eea0465125c2aea9ad9c0750a6c6d7ba4cbce3a22b8e2a54dd030",
+    "bytes": 425290891,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "id": "marc",
+  "title": "Modèles MARS2D de MARC (courants barotropes)",
+  "publisher": "Ifremer",
+  "homepage": "https://marc.ifremer.fr/resultats/courants/modeles_mars2d_atlantique_nord_est",
+  "license": "Licence Ouverte Etalab",
+  "vintage": "25 août 2025",
+  "citation": "Ifremer, MARC (Modélisation et Analyse pour la Recherche Côtière), modèles MARS2D MANGA700, FINIS250, MANW250 et SUDBZH250, https://marc.ifremer.fr",
+  "description": "Vitesses de courant intégrées sur la colonne d'eau, horaires, grilles de 700 m et de 250 m, lues par OPeNDAP sur le serveur THREDDS de l'Ifremer. Source : Ifremer, MARC (Modélisation et Analyse pour la Recherche Côtière), modèles MARS2D MANGA700, FINIS250, MANW250 et SUDBZH250, https://marc.ifremer.fr",
+  "used_for": "Courant de marée maximal de chaque case de mer (vives-eaux de coefficient 95)",
+  "files": [
+   {
+    "file": "FINIS250_2025-08-25T00_25h.npz",
+    "url": "https://tds1.ifremer.fr/thredds/dodsC/MARC-FINIS250-L1_MARS2D-FOR_FULL_TIME_SERIE.dods?U[688892:4:688988][0:1:753][25:1:583],V[…same]",
+    "sha256": "28dfa30f408fb8269b0b75d16eab7acd7da58601a73e4a894d5323836b39fd19",
+    "bytes": 17307059,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "MANW250_2025-08-25T00_25h.npz",
+    "url": "https://tds1.ifremer.fr/thredds/dodsC/MARC-MANW250-L1_MARS2D-FOR_FULL_TIME_SERIE.dods?U[688892:4:688988][0:1:353][0:1:1058],V[…same]",
+    "sha256": "297c0bf72aec5dc375b901959ac8fc99326a741b3f8c12e0ab5c71563bfe1292",
+    "bytes": 12769933,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "SUDBZH250_2025-08-25T00_25h.npz",
+    "url": "https://tds1.ifremer.fr/thredds/dodsC/MARC-SUDBZH250-L1_MARS2D-FOR_FULL_TIME_SERIE.dods?U[688892:4:688988][64:1:513][0:1:687],V[…same]",
+    "sha256": "d9cfddff1edd65b4400f7683078f764d524a5ca89cd0f113b7cfe8ee5a70289f",
+    "bytes": 8981159,
+    "retrieved": "2026-11-29"
+   },
+   {
+    "file": "MANGA700_2025-08-25T00_25h.npz",
+    "url": "https://tds1.ifremer.fr/thredds/dodsC/MARC-MANGA700-L1_MARS2D-FOR_FULL_TIME_SERIE.dods?U[172220:1:172244][578:1:946][20:1:557],V[…same]",
+    "sha256": "f295ab6d658d1185c8f369ee74036e88dd290e9af7d1e12905c797ad62c1107e",
+    "bytes": 6051465,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
   "id": "insee_aav",
   "title": "Aires d'attraction des villes 2020 (composition au 1er janvier 2026)",
   "publisher": "INSEE",
@@ -1316,26 +1377,6 @@
     "url": "https://open.urssaf.fr/api/explore/v2.1/catalog/datasets/etablissements-et-effectifs-salaries-au-niveau-commune-x-ape-last/exports/json?select=code_commune%2Ccode_ape%2Ceffectifs_salaries_2024&where=code_region%3D%2253%22",
     "sha256": "d44d22a8d9b7ea7ba29ac7dd0fa1b189e8817111583edab530c7b6d212b655be",
     "bytes": 5249095,
-    "retrieved": "2026-11-29"
-   }
-  ]
- },
- {
-  "id": "shom_homonim",
-  "title": "MNT bathymétrique de façade Atlantique (projet HOMONIM)",
-  "publisher": "Shom",
-  "homepage": "https://diffusion.shom.fr/produits/bathymetrie/mnt-facade-atl-homonim.html",
-  "license": "Licence Ouverte Etalab (v1.0 dans la fiche du Shom, v2.0 sur data.gouv.fr)",
-  "vintage": "2015",
-  "citation": "SHOM,2015. MNT Bathymétrique de façade Atlantique (Projet Homonim). http://dx.doi.org/10.17183/MNT_ATL100m_HOMONIM_WGS84",
-  "description": "Profondeur à 0,001° (~111 m), référence verticale niveau moyen des mers (NM), rééchantillonnée sur la grille de 100 m de la carte. Source : SHOM,2015. MNT Bathymétrique de façade Atlantique (Projet Homonim). http://dx.doi.org/10.17183/MNT_ATL100m_HOMONIM_WGS84",
-  "used_for": "Profondeur moyenne des cases de mer, côte (moins de 20 m de fond)",
-  "files": [
-   {
-    "file": "MNT_FACADE_ATLANTIQUE_HOMONIM_NM.7z",
-    "url": "https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/MNT_ATL100m_HOMONIM_PBMA_4326_PACK_DL/prepackage/MNT_FACADE_ATLANTIQUE_HOMONIM_NM/file/MNT_FACADE_ATLANTIQUE_HOMONIM_NM.7z",
-    "sha256": "b56b7d31d74eea0465125c2aea9ad9c0750a6c6d7ba4cbce3a22b8e2a54dd030",
-    "bytes": 425290891,
     "retrieved": "2026-11-29"
    }
   ]
