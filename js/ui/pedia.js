@@ -47,7 +47,7 @@ export function initPedia(data) {
       la règle exacte est publiée avec les données.</p>
       <h4>Ce que cette version ne contient pas</h4>
       <p>Pas de PIB, pas de croissance démographique, pas de chômage ni de loyers : ces données ne sont pas dans cette première
-      version. La version 2 ajoutera la couche maritime (bathymétrie SHOM, courants de marée).</p>
+      version. La mer porte déjà sa profondeur (bathymétrie HOMONIM du Shom, niveau moyen) ; la suite ajoutera les courants de marée.</p>
       <h4>Commandes</h4>
       <p>Glisser ou flèches / WASD pour se déplacer · molette, +/– ou double-clic pour zoomer · cliquer sur une ville ou un département pour l’ouvrir ·
       / ou ⌘K pour chercher · L pour parcourir les lentilles · R pour afficher ou masquer les ressources · ? pour tous les raccourcis · Échap pour fermer.</p>

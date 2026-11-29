@@ -18,10 +18,10 @@
    },
    {
     "file": "departements.geojson",
-    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=ADMINEXPRESS-COG.2026%3Adepartement&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&CQL_FILTER=code_insee+IN+%28%2722%27%2C%2729%27%2C%2735%27%2C%2756%27%2C%2744%27%2C%2749%27%2C%2750%27%2C%2753%27%2C%2761%27%2C%2772%27%2C%2785%27%29&COUNT=5000",
-    "sha256": "738c7eab0e5c8a7d0a6319788329cceb525d2fd02700abc2b1bcaa4d1878b7f0",
-    "bytes": 55083433,
-    "retrieved": "2026-11-28"
+    "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=ADMINEXPRESS-COG.2026%3Adepartement&SRSNAME=EPSG%3A2154&OUTPUTFORMAT=application%2Fjson&COUNT=5000&CQL_FILTER=code_insee+IN+%28%2722%27%2C%2729%27%2C%2735%27%2C%2756%27%2C%2714%27%2C%2744%27%2C%2749%27%2C%2750%27%2C%2753%27%2C%2761%27%2C%2772%27%2C%2785%27%29",
+    "sha256": "85300984c4137cbd718ba03e880941b4d65f97cf30ac1d6ec698ac105a31a60d",
+    "bytes": 56461189,
+    "retrieved": "2026-11-29"
    }
   ]
  },
@@ -1316,6 +1316,26 @@
     "url": "https://open.urssaf.fr/api/explore/v2.1/catalog/datasets/etablissements-et-effectifs-salaries-au-niveau-commune-x-ape-last/exports/json?select=code_commune%2Ccode_ape%2Ceffectifs_salaries_2024&where=code_region%3D%2253%22",
     "sha256": "d44d22a8d9b7ea7ba29ac7dd0fa1b189e8817111583edab530c7b6d212b655be",
     "bytes": 5249095,
+    "retrieved": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "id": "shom_homonim",
+  "title": "MNT bathymétrique de façade Atlantique (projet HOMONIM)",
+  "publisher": "Shom",
+  "homepage": "https://diffusion.shom.fr/produits/bathymetrie/mnt-facade-atl-homonim.html",
+  "license": "Licence Ouverte Etalab (v1.0 dans la fiche du Shom, v2.0 sur data.gouv.fr)",
+  "vintage": "2015",
+  "citation": "SHOM,2015. MNT Bathymétrique de façade Atlantique (Projet Homonim). http://dx.doi.org/10.17183/MNT_ATL100m_HOMONIM_WGS84",
+  "description": "Profondeur à 0,001° (~111 m), référence verticale niveau moyen des mers (NM), rééchantillonnée sur la grille de 100 m de la carte. Source : SHOM,2015. MNT Bathymétrique de façade Atlantique (Projet Homonim). http://dx.doi.org/10.17183/MNT_ATL100m_HOMONIM_WGS84",
+  "used_for": "Profondeur moyenne des cases de mer, côte (moins de 20 m de fond)",
+  "files": [
+   {
+    "file": "MNT_FACADE_ATLANTIQUE_HOMONIM_NM.7z",
+    "url": "https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/MNT_ATL100m_HOMONIM_PBMA_4326_PACK_DL/prepackage/MNT_FACADE_ATLANTIQUE_HOMONIM_NM/file/MNT_FACADE_ATLANTIQUE_HOMONIM_NM.7z",
+    "sha256": "b56b7d31d74eea0465125c2aea9ad9c0750a6c6d7ba4cbce3a22b8e2a54dd030",
+    "bytes": 425290891,
     "retrieved": "2026-11-29"
    }
   ]

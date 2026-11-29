@@ -157,8 +157,9 @@ function terrainRGB(w, i) {
   const wt = w.water[i];
   if (wt) {
     const base = w.waterRGB[wt] || w.waterRGB[1];
-    if (wt === 1) return mix(base, OCEAN_DEEP, Math.min(1, Math.max(0, -elev[i] / 4000)));
-    if (wt === 2) return shade(base, Math.max(-0.08, Math.min(0.06, (elev[i] + 100) / 1500)));
+    // Rescaled for the Breton shelf (SHOM: p95 ≈ 135 m, max 185 m); usaciv's were 4000 m and 1500 m.
+    if (wt === 1) return mix(base, OCEAN_DEEP, Math.min(1, Math.max(0, -elev[i] / 150)));
+    if (wt === 2) return shade(base, Math.max(-0.08, Math.min(0.06, (elev[i] + 15) / 150)));
     return base;
   }
   let c = landRGB(w, i);
